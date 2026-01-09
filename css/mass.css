@@ -1,0 +1,420 @@
+
+*{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+    font-family: "Roboto";
+}
+
+.navbar-light .navbar-brand {
+    color: #a93235;
+    font-size: 24px;
+    font-weight: 700;
+    text-transform: capitalize;
+}
+
+.navbar-light .navbar-brand:hover{
+    color:black;
+    
+}
+
+header{
+    position: fixed;
+    width: 100%;
+    z-index: 10;
+    background-color: lightblue;
+    box-shadow: 0 10px 10px -5px rgba(195, 75, 75, 0.5);
+}
+
+.navbar-light .navbar-nav .nav-link.active, .navbar-light .navbar-nav .show>.nav-link{
+    color: #a93235;
+    font-size:17px;
+    text-transform:capitalize;
+    font-weight:600;
+    margin-left: 18px;
+}
+
+
+button.btn.btn-outline-success {
+    color: white;
+    background-color:#a93235 ;
+    padding: 8px 24px;
+    border: 2px solid #a93235;
+    border-radius: 8px;
+    font-weight: 600;
+    text-transform: capitalize;
+}
+
+button.btn.btn-outline-success:hover{
+    background-color: white;
+    color: black;
+    border-radius: 8px;
+    border: 2px solid #a93235;
+}
+
+/* header end hear  */
+
+/* banner sec start  */
+
+.carousel-item img {
+    width: 100%;
+    height: 100vh;               
+}
+
+
+
+img.d-block.w-100 {
+    object-fit: cover;
+}
+
+/* banner sec end  */
+.view_btnn{
+    text-align: center;
+}
+.view_btnn a{
+    text-decoration: none;
+    color: white;
+    font-size: 20px;
+    padding: 10px;
+}
+.view_btnn a:hover{
+    color: #a93235;
+}
+.view_btnn{
+ background-color: white;
+}
+
+.bw{
+    background-color:#f4f4f4;
+    border-radius: 30px;
+    padding: 4rem;
+    margin: 20px;
+    margin-top: 3rem;
+}
+.ov p{
+    text-align: justify;
+}
+
+.bw hr{
+    margin-top:2rem;
+}
+
+.support{
+    display: flex;
+    align-items: center;
+}
+
+
+/* ---------- */
+
+.spalist{
+    /* background-color: #f4f4f4; */
+    padding: 3rem;
+}
+
+.spalist_heading{
+    text-align: center;
+    color: #a93235;
+}
+
+.spalist_heading hr{
+    width: 206px;
+    padding: 1px;
+    color: #a93235;
+    margin: auto;
+}
+
+.spaiimage{
+    width: 150px;
+    height: 150px;
+    padding:26px;
+    background-color:#f4f4f4;
+    border-radius: 50%;
+}
+.cradlogy h5{
+    margin-top: 24px;
+    margin-left: 10px;
+    text-transform: capitalize;
+}
+
+
+/* doctor section  */
+/* card section  */
+
+.ourdoctors{
+    padding: 3rem;
+    background-color: #f4f4f4;
+}
+
+.ourdoctors h1{
+    text-align: center;
+    text-transform: capitalize;
+    margin-bottom: 20px;
+    color: #a93235;
+}
+
+.ourdoctors hr{
+   width: 206px;
+    padding: 1px;
+    color: #a93235;
+    margin: auto;
+    height:4px;
+}
+
+.doc_contant{
+    background-color: #a93235;
+    text-align: center;
+    color: #fff;
+    padding: 8px;
+}
+
+.doctor_contant {
+    border-radius: 20px;
+    overflow: hidden;
+}
+
+.blogs h1{
+    color: #a93235;
+}
+
+
+.blogs hr{
+     width: 140px;
+    /* padding: 1px; */
+    color:#a93235;
+    height:4px;
+
+}
+.bbt{
+    float:right;
+    margin-right: 20px;
+    margin-bottom: 16px;
+}
+/* card section :end */
+.btn-danger:hover{
+    color: #a93235;
+    background-color: #f4f4f4;
+    font-weight: 600;
+}
+ /* form section  */
+ input#name {
+    width: 300px;
+    align-items: center;
+    border: 2px solid black;
+    border-radius: 4px;
+}
+
+input#email {
+    border-radius: 4px;
+    border: 2px solid black;
+      width: 300px;
+}
+
+textarea#message
+{
+     width: 300px;
+    align-items: center;
+    border: 2px solid black;
+    border-radius: 4px;
+}
+
+.map iframe{
+    border-radius: 20px;
+    width: 100% !important;
+}
+
+/* form or mep section end  */
+/* footer  */
+footer{
+    background-color:#f4f4f4;
+}
+
+
+footer a{
+    text-decoration: none;
+    text-transform: capitalize;
+    color: black;
+    line-height: 34px;
+    font-size: 16px;
+    font-weight: 400;
+    transform:translateY(-8px);
+}
+
+footer ul{
+    list-style: none;   
+    /* margin-right: 10px; */
+}
+
+.ftext p{
+    text-align: justify;
+    color: #fff;
+}
+.ourlinks ul li h2{
+     text-align:justify;
+}
+
+.ourlinks ul li{
+    text-align: justify;
+}
+
+.ourlinks h2{
+    text-align: center;
+    color: #a93235;
+}
+.images_ftr{
+    transform:translateY(-8px);
+}
+.images_ftr:hover{
+    transform:scale(1);
+    transition:.5s;
+
+}
+
+.ftext h2{
+    text-align: center;
+    color:white;
+}
+.ftext{
+    background-color: #a93235;
+    padding: 14px;
+    border-radius: 10px;
+    border: 6px solid black;
+    border: transparent;
+    margin: 10px;
+    /* transform:translateY(-8px); */
+}
+.designe h3{
+    text-align: center;
+    margin-top: 18px;
+    color: #a93235;
+    
+}
+
+    
+.images_ftr img{
+    margin-top: 10px;
+}
+
+.ftext:hover{
+    background-color:firebrick;
+    border: 6px solid firebrick;
+    color: black;
+    transition:.5s;
+    transform:scale(1);
+
+}
+
+footer .hrr{
+    margin-top: 30px;
+}
+
+footer a:hover{
+    margin:2px 0 2px 6px;
+    color: #a93235;
+    transition:.5s;
+    
+}
+
+  /* watsap */
+  #fixedWhatsAppIcon {
+  display: block;
+  position: fixed;
+  right: 20px;
+  bottom: 60px;
+  width: 50px;
+  height: 50px;
+  background-color: #54b460;
+  text-align: center;
+  line-height: 50px;
+  color: #fff;
+  border-radius: 50%;
+  font-size: 24px;
+  z-index: 9999;
+}
+#fixedWhatsAppIcon:hover {
+  background-color: #339933;
+}
+
+/* splaist sec new file  */
+.self{
+    background-color: #f0c9cf;
+    text-align: center;
+    padding:28px 50px;
+    border-radius: 16px;
+}
+.spacie h1{
+    margin-top: 20px;
+    /* gap: top 10px; */
+    color: #a93235;
+}
+.self{
+    margin-top: 10px;
+}
+.spacie hr{
+    width: 214px;
+    height: 6px;
+    background-color:#a93235;
+}
+/* 
+.spacial_main{
+    min-height: 600px;
+} */
+.spacial_main{
+    padding-top: 5rem;
+}
+
+/* contact page  */
+.mapes_main{
+    padding-top: 5rem;
+}
+
+.htwo h2{ 
+    font-size: 24px;
+    margin-bottom: 30px;
+    font-weight: 500;
+    color: #a93235;
+}
+
+.mapes_main iframe{
+    border-radius: 10px;
+}
+
+.mapes_main img{
+    border-radius: 10px;
+}
+
+.mapes_main p{
+    font-weight:500;
+    line-height: 28px;
+    color: rgb(39, 37, 37);
+    text-align: justify;
+}
+.mapes_main p span{
+    font-weight: 700;
+    margin-right: 10px;
+    color:black;
+    text-transform: uppercase;
+}
+
+.mapes_main hr{
+    color: rgb(167, 162, 162);
+    margin-top: 10px;
+}
+
+/* bloge page  */
+.blogpg
+{
+ padding: 4rem;
+}
+
+/* doctor sec  */
+#blog h5{
+     color: #a93235;
+     font-size: 16px;    
+     font-weight: 400;
+}
+
+#blog span{
+    color: black;
+    font-size: 20px;
+}
